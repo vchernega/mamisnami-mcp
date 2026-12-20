@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ru.mamisnami/baby-market",
+  "description": "Find baby products and sellers in Russia, compare stroller prices and plan a newborn shopping list.",
+  "title": "Mamy s Nami — Baby Marketplace",
+  "version": "1.0.0",
+  "websiteUrl": "https://mamisnami.ru/mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mamisnami.ru/mcp/"
+    }
+  ]
+}
