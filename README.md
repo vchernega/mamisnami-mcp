@@ -1,5 +1,7 @@
 # Мамы с нами · Baby Marketplace
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-vchernega-mamisnami-mcp-b92b4ac8/badge.svg)](https://www.tensorblock.co/mcp/servers/github-vchernega-mamisnami-mcp-b92b4ac8)
+
 Find public offers, sellers and model comparisons at mamisnami.ru. A request or listing is a draft until the user submits it on the site.
 
 [Website and connection guide](https://mamisnami.ru/mcp/) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/ru.mamisnami%2Fbaby-market/versions/latest) · [Input schemas](tools.json)
